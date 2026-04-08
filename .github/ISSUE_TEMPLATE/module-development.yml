@@ -1,0 +1,48 @@
+name: Module Development
+description: 新模块开发或已有模块结构性修改
+title: "[module] "
+labels:
+  - module-development
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Research Problem
+      description: 这项开发服务于哪个研究问题？
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: 计划修改哪些代码、配置、文档？
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done Criteria
+      description: 什么结果算完成？
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: 最终要交付哪些代码、配置、图表或文档？
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence Plan
+      description: 需要什么实验或验证来证明这项开发有科研意义？
+    validations:
+      required: true
+  - type: textarea
+    id: records
+    attributes:
+      label: Record Updates
+      description: 需要怎样更新 experiments/ledger.csv 和 docs/decision-log.md？如果不需要，请说明原因。
+    validations:
+      required: true

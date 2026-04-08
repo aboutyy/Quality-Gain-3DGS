@@ -1,0 +1,48 @@
+name: Experiment Reproduction
+description: 复现实验或复核已有结果
+title: "[repro] "
+labels:
+  - experiment-reproduction
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Target Result
+      description: 要复现哪篇论文、哪组图表或哪次组会结果？
+    validations:
+      required: true
+  - type: textarea
+    id: assets
+    attributes:
+      label: Required Assets
+      description: 数据、配置、checkpoint、代码版本分别是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Reproduction Protocol
+      description: 复现流程和成功标准是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: 最终要交付哪些复现实验结果、表格、脚本或说明？
+    validations:
+      required: true
+  - type: textarea
+    id: records
+    attributes:
+      label: Record Updates
+      description: 如何更新 experiments/ledger.csv 与 docs/decision-log.md？
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks
+      description: 最可能导致复现失败的地方是什么？
+    validations:
+      required: false

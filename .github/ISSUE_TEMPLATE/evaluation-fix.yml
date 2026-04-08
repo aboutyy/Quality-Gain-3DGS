@@ -1,0 +1,48 @@
+name: Evaluation Fix
+description: 评价流程、指标定义或数据拆分修正
+title: "[eval] "
+labels:
+  - evaluation-fix
+body:
+  - type: textarea
+    id: issue
+    attributes:
+      label: Evaluation Problem
+      description: 现在的评价流程哪里有问题？
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: 这个问题会影响哪些结果或结论？
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Proposed Fix
+      description: 准备如何修复？
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: 最终要产出哪些修正后的评测结果、脚本或说明？
+    validations:
+      required: true
+  - type: textarea
+    id: backfill
+    attributes:
+      label: Backfill Plan
+      description: 是否需要重跑历史实验或修正表格？
+    validations:
+      required: true
+  - type: textarea
+    id: records
+    attributes:
+      label: Record Updates
+      description: 如何更新 experiments/ledger.csv 与 docs/decision-log.md？
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: PR Evidence Check
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+jobs:
+  pr-evidence-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+
+      - name: Write PR body to file
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+
+          Path("tmp").mkdir(exist_ok=True)
+          Path("tmp/pr_body.md").write_text(os.environ.get("PR_BODY", ""), encoding="utf-8")
+          PY
+
+      - name: Validate PR evidence
+        run: python scripts/check_pr_evidence.py tmp/pr_body.md

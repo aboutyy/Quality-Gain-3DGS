@@ -1,0 +1,48 @@
+name: Ablation Study
+description: 消融实验或机制验证
+title: "[ablation] "
+labels:
+  - ablation-study
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: 这次消融要区分什么因果关系？
+    validations:
+      required: true
+  - type: textarea
+    id: factors
+    attributes:
+      label: Factors
+      description: 只改变哪些变量，保持哪些变量不变？
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics
+      description: 观测哪些指标，为什么是这些指标？
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: 最终需要产出哪些消融表、图或结论摘要？
+    validations:
+      required: true
+  - type: textarea
+    id: ledger
+    attributes:
+      label: Ledger Plan
+      description: 预计如何登记 run_id、config、dataset version 和结果？
+    validations:
+      required: true
+  - type: textarea
+    id: records
+    attributes:
+      label: Record Updates
+      description: 是否需要同步更新 docs/decision-log.md？如果需要，更新什么结论？
+    validations:
+      required: true

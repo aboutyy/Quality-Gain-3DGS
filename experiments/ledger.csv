@@ -1,0 +1,2 @@
+run_id,issue_id,branch,commit,dataset_version,config,seed,env,checkpoint_uri,metrics,ablation_purpose,status
+20260408-000,repo-bootstrap,main,TBD,NA,NA,NA,NA,NA,"scaffold only","bootstrap collaboration skeleton",done

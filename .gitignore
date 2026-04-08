@@ -1,0 +1,20 @@
+.DS_Store
+.worktrees/
+worktrees/
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+
+# Research artifacts that should live in external storage or experiment systems.
+artifacts/
+checkpoints/
+data/
+datasets/
+outputs/
+results/
+wandb/
+*.ckpt
+*.pth
+*.pt
