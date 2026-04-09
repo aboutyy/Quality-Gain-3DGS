@@ -51,3 +51,32 @@
   - `scripts/check_pr_evidence.py` now rejects common placeholder content in required sections.
   - The linked-issue regex now accepts `#123` or word-bounded `N/A`, avoiding substring false positives.
   - All issue templates now require explicit deliverables plus ledger/decision-log update planning.
+
+# Research Roadmap And GitHub Backlog
+
+- [x] Create a working branch for the roadmap/backlog batch.
+- [x] Distill `Quality Gain 3DGS Proposal.docx` into roadmap and hypothesis docs.
+- [x] Link the new docs from repository documentation.
+- [x] Configure GitHub labels, milestones, and `main` branch protection.
+- [x] Create the first batch of executable GitHub issues aligned with M0-M3.
+- [x] Verify the local branch state and remote GitHub configuration.
+
+## Review
+
+- Status: completed.
+- Goal: convert the proposal from申请书叙事 into a research execution system that students can pick up immediately.
+- Remote state at start:
+  - repository visibility: `PUBLIC`
+  - default branch: `main`
+  - branch protection: not enabled
+- Local state at start:
+  - branch: `codex/research-roadmap-backlog`
+  - existing uncommitted change preserved: `.gitignore` ignores proposal and council artifacts
+- Remote state after execution:
+  - `main` protection enabled with `1` required review, conversation resolution, and required check `pr-evidence-check`
+  - milestones created: `M0 Baseline & Benchmark`, `M1 Defect Diagnosis`, `M2 Quality-Gain View Planning`, `M3 Incremental Update & Prototype`
+  - issues created: `#1` to `#5`
+- Verification:
+  - `python3 -m unittest discover -s tests -p 'test_*.py'` -> `7 tests`, `OK`
+  - `gh api repos/aboutyy/Quality-Gain-3DGS/branches/main/protection` confirms required review + conversation resolution + `pr-evidence-check`
+  - `gh issue list --state open` confirms issues `#1` to `#5` are attached to the intended milestones

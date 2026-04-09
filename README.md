@@ -25,6 +25,8 @@
 
 - `.github/`：GitHub issue / PR 模板与自动检查。
 - `docs/decision-log.md`：关键研究决策与 claim 演化记录。
+- `docs/research-roadmap.md`：课题路线图、里程碑和学生工作流。
+- `docs/hypotheses.md`：核心假设、证据要求和证伪信号。
 - `experiments/ledger.csv`：实验台账，所有有效运行都必须登记。
 - `scripts/check_pr_evidence.py`：PR 说明完整性检查。
 - `tasks/`：执行清单与项目经验。
@@ -85,6 +87,11 @@ PI 每周至少进行一次集中 review，review 的对象不是“代码写得
 
 ## GitHub 侧配置
 
-本地已经准备好模板和检查脚本，但 GitHub 仓库创建、私有仓库设置、分支保护和 required checks 需要在远端完成。操作说明见：
+当前远端仓库已存在，地址为 [Quality-Gain-3DGS](https://github.com/aboutyy/Quality-Gain-3DGS)，默认分支为 `main`。`main` 已启用 branch protection，要求 PR、1 个 approval、conversation resolution 和 `pr-evidence-check` 通过后才能合并。后续若需调整规则或仓库可见性，见：
 
 - [docs/github-setup.md](docs/github-setup.md)
+
+## 研究文档
+
+- [docs/research-roadmap.md](docs/research-roadmap.md)
+- [docs/hypotheses.md](docs/hypotheses.md)
